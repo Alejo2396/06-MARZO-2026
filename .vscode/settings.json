@@ -1,0 +1,8 @@
+{
+    "terminal.integrated.defaultProfile.windows": "PowerShell 7 portable",
+    "terminal.integrated.profiles.windows": {
+        "PowerShell 7 portable": {
+            "path": "C:\\PowerShell-7.5.4\\pwsh.exe"
+        }
+    }
+}

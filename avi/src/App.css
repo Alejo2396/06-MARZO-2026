@@ -1,0 +1,702 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+
+  min-height: 100vh;
+  background-size: cover;
+  background-attachment: fixed;
+
+  background:
+  radial-gradient(circle at 20% 30%, rgba(255,255,255,0.12), transparent 40%),
+  radial-gradient(circle at 80% 70%, rgba(255,255,255,0.12), transparent 40%),
+  linear-gradient(
+    135deg,
+    #5A1FD6 0%,
+    #6A1B9A 40%,
+    #4F6BFF 70%,
+    #6FA8DC 100%
+  );
+}
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+
+/* ---- NAV ---- */
+nav {
+  background: linear-gradient(135deg, #4A148C 0%, #6A1B9A 40%, #6FA8DC 80%);
+  color: white;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+nav a {
+  color: white;
+  text-decoration: none; 
+  font-weight: 500;
+  margin: 0 1rem;
+  
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  color: #f4f6f9;
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-2px);
+  border-radius: 5px;
+  padding: 0.3rem 0.6rem;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  padding: 0.6rem 1rem;
+  margin-left: 2rem;
+  gap: 7rem;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  
+}
+
+
+/* logo */
+.logo-img {
+  height: 40px;
+  width: auto;
+  margin-right: 0.5rem;
+  margin-left: 1.5rem;
+  vertical-align: middle;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+}
+
+
+/* botones (login y registro) */
+.btn-nav {
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.btn-login {
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btn-register {
+  background-color: #6A1B9A;
+  color: #ffffff;
+  border: 2px solid #6A1B9A;
+}
+
+.btn-login:hover {
+  background-color: white;
+  color: #6A1B9A;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  border: 2px solid white;
+}
+
+.btn-register:hover {
+  background-color: #4A148C;
+  color: white;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  border: 2px solid #6A1B9A;
+}
+
+
+
+
+/* ---- BIENVENIDA AL TEST ---- */
+.welcome-section {
+  padding: 3rem 0;
+  min-height: 80vh;
+}
+
+.welcome-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.welcome-title {
+  color: #2ECC40;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.user-info {
+  background: linear-gradient(135deg, #2ECC40);
+  color: white;
+  padding: 1px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.test-info {
+  margin-bottom: 2rem;
+}
+
+.test-info h2 {
+  color: #4A148C;
+  margin-bottom: 1.5rem;
+}
+
+.info-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.info-card-small {
+  background: rgba(255,255,255,0.9);
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+}
+
+.info-card-small .card-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.info-card-small h3 {
+  color: #4A148C;
+  margin-bottom: 0.5rem;
+}
+
+.instructions {
+  background: rgba(255,255,255,0.9);
+  padding: 1.5rem;
+  border-radius: 10px;
+  text-align: left;
+  margin-bottom: 2rem;
+  border-left: 4px solid #6A1B9A;
+}
+
+.instructions h3 {
+  color: #4A148C;
+  margin-bottom: 1rem;
+}
+
+.instructions ul {
+  color: #6c757d;
+  line-height: 1.6;
+  padding-left: 20px;
+}
+
+.start-test-button {
+  background: linear-gradient(135deg, #6A1B9A, #7B1FA2);
+  color: white;
+  border: none;
+  padding: 1.5rem 3rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 20px rgba(106, 27, 154, 0.3);
+}
+
+.start-test-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(106, 27, 154, 0.4);
+}
+
+
+
+
+/* ---- PROGRAMAS ---- */
+
+.programas {
+    padding: 2rem;
+    max-width: 1100px;
+    margin: auto;
+  }
+
+.programas h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.programas select {
+  padding: 0.5rem;
+}
+
+.programas table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255,255,255,0.9);
+  border: 2px solid #6A1B9A;
+}
+
+.programas th, td {
+  padding: 1rem;
+  border: 1px solid #6A1B9A;
+  text-align: left;
+}
+
+.programas th {
+  background-color: #6FA8DC;
+  color: #4A148C;
+}
+
+#nivelFiltro, #areaFiltro{
+  background: linear-gradient(135deg, #6FA8DC, #6FA8DC);
+  border: 2px solid #6A1B9A;
+  color: #4A148C;
+  padding: 10px;
+  font-size: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+
+
+  /* INICIO */
+.hero {
+  background: transparent;
+  color: white;
+  padding: 4rem 0;
+  min-height: 30vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-title {
+    color: white;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  text-shadow: 2px 2px 4px rgba(74, 20, 140, 0.6);
+}
+
+.hero-text {
+  color: rgba(255,255,255,0.9);
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  line-height: 1.8;
+  opacity: 0.95;
+}
+
+.cta-button {
+  background: linear-gradient(135deg, #6A1B9A, #7B1FA2);
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.cta-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(135deg, #4A148C, #6A1B9A);
+}
+
+.hero-img {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Info Section */
+.info-section {
+  padding: 4rem 0;
+  background: transparent;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: #4A148C;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.info-card {
+  background: rgba(255,255,255,0.9);
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  border: 1px solid #e9ecef;
+}
+
+.info-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.info-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #2ECC40;
+}
+
+.info-card p {
+  color: #6c757d;
+  line-height: 1.6;
+}
+
+.info-card:nth-child(1) .card-icon {
+  color: #2ECC40;
+}
+
+.info-card:nth-child(2) .card-icon {
+  color: #6A1B9A;
+}
+
+.info-card:nth-child(3) .card-icon {
+  color: #6FA8DC;
+}
+
+/* Programs Preview */
+.programs-preview {
+  padding: 4rem 0;
+  background: transparent;
+}
+
+.programs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.program-card {
+  background: rgba(255,255,255,0.9);
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.program-card:hover {
+  transform: translateY(-5px);
+  border-left: 4px solid #6A1B9A;
+}
+
+.program-card h4 {
+  color: #2ECC40;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.program-card p {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+
+/* ===============================
+   RESPONSIVE GLOBAL
+================================ */
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.container {
+  padding: 0 1rem;
+}
+
+/* (Todo el responsive permanece EXACTAMENTE igual porque no usa colores) */
+
+.admin-page {
+  margin-left: 240px;
+  padding: 20px;
+}
+
+/* =============================== FOOTER =============================== */
+.footer {
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(5px);
+  color: white;
+  padding: 3rem 0 1rem;
+  margin-top: 4rem;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr 0.8fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.footer-section h3,
+.footer-section h4 {
+  color: #6FA8DC;
+  margin-bottom: 1rem;
+}
+
+.footer-section p,
+.footer-section li {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-link {
+  color: #4da6ff;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+/* =============================== GATO =============================== */
+
+.footer-mascot {
+  width: 120px;
+  height: auto;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* =============================== MODAL DEL GATO =============================== */
+
+.modal-gato{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.gato-grande{
+  width: 300px;
+  height: auto;
+}
+
+/* =============================== FOOTER BOTTOM =============================== */
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #333;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+/* =============================== RESPONSIVE =============================== */
+
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===============================
+   PRIVACIDAD Y TERMINOS
+================================ */
+
+.privacy-page{
+  padding: 4rem 0;
+}
+
+/* cuadro del titulo */
+.privacy-title-box{
+  background: rgba(255,255,255,0.95);
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 2rem;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.privacy-title-box h1{
+  color: #4A148C;
+}
+
+/* cuadro contenido */
+.privacy-content-box{
+  background: rgba(255,255,255,0.95);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.privacy-content-box h3{
+  color: #6A1B9A;
+  margin-top: 1.5rem;
+}
+
+.privacy-content-box p{
+  color: #6c757d;
+  line-height: 1.7;
+}
+
+/* ===============================
+   CUADROS PRIVACIDAD Y TERMINOS
+================================ */
+
+.legal-title-box,
+.legal-content-box{
+  background: rgba(255,255,255,0.95);
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.legal-title-box:hover,
+.legal-content-box:hover{
+  transform: translateY(-10px);
+  box-shadow: 0 15px 45px rgba(0,0,0,0.3);
+}
+
+.legal-title-box h1{
+  color: #4A148C;
+}
+
+.legal-content-box h3{
+  color: #6A1B9A;
+  margin-top: 1.5rem;
+}
+
+/* ===============================
+   ANIMACION GLOBAL CUADROS
+================================ */
+
+.info-card-small,
+.instructions,
+.program-card,
+.info-card,
+.privacy-title-box,
+.privacy-content-box,
+.legal-title-box,
+.legal-content-box,
+.video,
+.imagen {
+  transition: all 0.35s ease;
+  cursor: pointer;
+}
+
+.info-card-small:hover,
+.instructions:hover,
+.program-card:hover,
+.info-card:hover,
+.privacy-title-box:hover,
+.privacy-content-box:hover,
+.legal-title-box:hover,
+.legal-content-box:hover,
+.video:hover,
+.imagen:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 45px rgba(0,0,0,0.25);
+}
+
+/* ===============================
+   FOOTER MOVIMIENTO
+================================ */
+.footer-section {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  cursor: pointer;
+}
+
+.footer-section:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+.footer-section a,
+.footer-section p,
+.footer-section li,
+.footer-bottom {
+  transition: transform 0.35s ease;
+}
+
+.footer-section:hover a,
+.footer-section:hover p,
+.footer-section:hover li,
+.footer-section:hover .footer-bottom {
+  transform: translateY(-2px);
+}
+
+.footer-mascot:hover {
+  transform: translateY(-15px) scale(1.05);
+  box-shadow: 0 15px 45px rgba(0,0,0,0.35);
+}
